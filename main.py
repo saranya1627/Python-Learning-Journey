@@ -1,4 +1,10 @@
-print("hello World!")
-name = input("Enter your name: ")
-age = int(input("Enter your age: "))
-print(f"Hello {name}, your {age} years old!!")
+#sum
+num1 = int(input("Enter a number"))
+num2 = int(input("Enter a number"))
+
+sum = num1 + num2
+diff = num1 - num2
+pro = num1 * num2
+divi = num1 / num2
+
+print(sum, diff, pro, divi)
