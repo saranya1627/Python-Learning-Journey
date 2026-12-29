@@ -1,0 +1,61 @@
+students_name = ["sara", "ammu", "ammi", "saran", "san"]
+students_marks = {"sara" : "54", "ammu" : "34", "ammi" : "99", "saran" : "90", "san" : "97"}
+
+print("--------THE DETAILS------")
+for name, marks in students_marks.items():
+    print(f"{name:<5} : {marks}")
+
+print("--------THE HIGHEST-------")
+highest = 0
+for marks in students_marks.values():
+    if int(marks) > highest:
+        highest = int(marks)
+
+for name, marks in students_marks.items():
+    if highest == int(marks):
+        print(f"{name} : {marks}")
+
+print("--------THE AVERAGE---------")
+total = 0
+for marks in students_marks.values():
+    total = total + int(marks)
+    average = total / len(students_marks)
+
+print(f"The average {average}")
+
+print("-----STUDENTS ABOVE 80-------")
+for name, marks in students_marks.items():
+    if int(marks) >= 80:
+        print(f"{name:>5} : {marks}")
+
+print("-------THE lOWEST-----")
+for name, marks in students_marks.items():
+    if int(marks) < 50:
+        print(f"{name} : {marks}")
+
+count = 0
+for marks in students_marks.values():
+    if int(marks) < 50:
+        count += 1
+
+print(f"The count of fail {count}")
+
+names = list(students_marks.keys())
+marks = list(students_marks.values())
+
+for i in range(len(marks)):
+    for j in range(len(marks) -1):
+        if int(marks[j]) < int(marks[j + 1]):
+            temp = marks[j]
+            marks[j] = marks[j + 1]
+            temp = marks[j]
+
+              # Swap names
+            temp = names[j]
+            names[j] = names[j + 1]
+            names[j + 1] = temp
+
+print("STUDENTS IN DESCENDING ORDER")
+
+for i in range(len(marks)):
+    print(f"{names[i]:<5} : {marks[i]}")
